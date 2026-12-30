@@ -10,7 +10,7 @@
 <main>
 
 <!--topnav-->
-<div class="topnav">
+<div class="topnav" role="navigation" aria-label="Main">
     <div class="center-align">
         <i class="icon-container background-element bi-house-door-fill"></i>
         <a href="../../index.html">ABOUT</a>
@@ -18,9 +18,9 @@
         <a href="../html/work-exp.html">EXPERIENCE</a>
         <i class="icon-container background-element bi bi-folder-fill"></i>
         <div class="dropdown">
-            <button class="dropbtn">PROJECTS</button>
+            <button class="dropbtn" aria-haspopup="true" aria-expanded="false">PROJECTS</button>
             <div class="dropdown-content">
-                <a href="../html/pgrm-projects.html">PROGRAMMING</a>
+                <a href="../html/pgrm-projects.html" aria-current="page">PROGRAMMING</a>
                 <a href="../html/res-projects.html">RESEARCH</a>
                 <a href="../html/ind-projects.html">INDEPENDENT</a>
             </div>   
@@ -31,10 +31,10 @@
  <!--programming projects content-->
  <section id="programming">
  <div>
-    <h2 class="center-align"> Programming Projects</h2>
+    <h1 class="center-align"> Programming Projects</h1>
     <div class="content-pad grid-container">
         <div class="grid-item" style="place-self: center;">
-            <p><b>Messaging Web Application</b> </p>
+            <h2><b>Messaging Web Application</b> </h2>
             <p style="text-align: left;">In a group of 5 developed a messaging web application. Technical documents were 
                created describing project details. React.js was used for frontend development, Node.js 
                and Express.js for backend development, and MongoDB for database.
@@ -49,7 +49,7 @@
             <iframe src="../docs/SkillMatch Presentation.pdf" width="100%" height="330px" style="border: none;" title="Embedded SkillMatch Presentation PDF Viewer"></iframe>
         </div>
         <div class="grid-item" style="place-self: center;">
-            <p><b>Local Services Market Web Application</b> </p>
+            <h2><b>Local Services Market Web Application</b> </h2>
             <p style="text-align: left;"> In a group of 5 developed a local services market web application, that allows 
                service providers (“workers”) and service seekers (“employers”) to connect, 
                meet, and provide/ receive a service. Technical documents were created describing 
@@ -59,7 +59,7 @@
         </div>
 
         <div class="grid-item" style="place-self: center;">
-            <p><b>Data Visualization and Analytics</b> </p>
+            <h2><b>Data Visualization and Analytics</b> </h2>
             <p style="text-align: left;">Collaborated in a group of 3 to research and use data visualization techniques and 
                strategies to present data related to factors that contribute to the best quality and 
                duration of sleep in an effective way. Utilized the programming language R to 
@@ -78,7 +78,7 @@
             </video>
         </div>
         <div class="grid-item" style="place-self: center;">
-            <p><b>Solar System Simulation</b> </p>
+            <h2><b>Solar System Simulation</b> </h2>
             <p style="text-align: left;">Teamed up to create an interactive solar system simulation using
                Python and Computer Graphics libraries/concepts.
             </p>

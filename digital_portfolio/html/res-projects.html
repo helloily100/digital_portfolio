@@ -10,7 +10,7 @@
 <main>
 
 <!--topnav-->
-<div class="topnav">
+<div class="topnav" role="navigation" aria-label="Main">
     <div class="center-align">
         <i class="icon-container background-element bi-house-door-fill"></i>
         <a href="../../index.html">ABOUT</a>
@@ -18,10 +18,10 @@
         <a href="../html/work-exp.html">EXPERIENCE</a>
         <i class="icon-container background-element bi bi-folder-fill"></i>
         <div class="dropdown">
-            <button class="dropbtn">PROJECTS</button>
+            <button class="dropbtn" aria-haspopup="true" aria-expanded="false">PROJECTS</button>
             <div class="dropdown-content">
                 <a href="../html/pgrm-projects.html">PROGRAMMING</a>
-                <a href="../html/res-projects.html">RESEARCH</a>
+                <a href="../html/res-projects.html" aria-current="page">RESEARCH</a>
                 <a href="../html/ind-projects.html">INDEPENDENT</a>
             </div>   
         </div>
@@ -30,10 +30,10 @@
 
  <!--research projects content-->
  <section id="research">
-    <h2 class="center-align"> Research Projects</h2>
+    <h1 class="center-align"> Research Projects</h1>
     <div class="content-pad grid-container">
         <div class="grid-item" style="place-self: center;">
-            <p><b>CSULB Web Pages Usability and Accessibility Evaluation</b> </p>
+            <h2><b>CSULB Web Pages Usability and Accessibility Evaluation</b> </h2>
             <p style="text-align: left;"> Evaluated the usability and accessibility of 3 CSULB web 
                 pages, observing users performing tasks to find usability issues, identify 
                 problems, and gather feedback to improve the design and functionality of the 
@@ -42,15 +42,15 @@
             <p style="text-align: left;">Report documentations aren't available due to confidentiality. </p>
         </div>
         <div class="grid-item" >
-            <img src="../media/user-testing-flyer-img.png" alt="display user testing flyer" width="200" height="250">
+            <img src="../media/user-testing-flyer-img.png" alt="user testing flyer" width="200" height="250">
             <p style="font-size: 8px;"><i>(Screenshot of User Testing Flyer used to recruit participants.)</i> </p>
         </div>
 
         <div class="grid-item" >
-            <img src="../docs/CUDA-research-poster.jpg" alt="display CUDA Research Poster" width="300" height="220">
+            <img src="../docs/CUDA-research-poster.jpg" alt="CUDA Research Poster" width="300" height="220">
         </div>
         <div class="grid-item" style="place-self: center;">
-            <p><b>Comparing Human versus Computer Synthesized Voices: Effects on Student Cognitive Engagement in Instructional Videos</b> </p>
+            <h2><b>Comparing Human versus Computer Synthesized Voices: Effects on Student Cognitive Engagement in Instructional Videos</b> </h2>
             <p style="text-align: left;"> Presented at the 19th Annual CSULB HFES Student Research Conference. The study examines whether the 
                 properties of online learning, such as narration voice, influences the cognitive engagement of students when viewing online lectures.
             </p>
@@ -58,7 +58,7 @@
         </div>         
        
         <div class="grid-item" style="place-self: center;">
-            <p><b>Propositions in California Regarding About Privacy Rights</b> </p>
+            <h2><b>Propositions in California Regarding About Privacy Rights</b> </h2>
             <p style="text-align: left;"> Showcased at the UROP Spring 2021 Virtual Research Symposium. Reviewed Propositions regarding about 
                 personal data privacy between 1972-2020. These Propositions where evaluated based on purpose, the public opinion,
                 proponents' opinion, and opponents' opinion.
@@ -66,7 +66,7 @@
             <p style="text-align: left;">Link: <a href="../docs/UROP-research-poster.png" target="_blank" style="color: #bca0f4; text-decoration: underline;">Poster</a></p>
         </div>
         <div class="grid-item">
-            <img src="../docs/UROP-research-poster.png" alt="display UROP Research Poster" width="300" height="220">
+            <img src="../docs/UROP-research-poster.png" alt="UROP Research Poster" width="300" height="220">
         </div>
 
     </div>
